@@ -1,0 +1,33 @@
+:root{--paper:#f3eff2;--ink:#28222b;--muted:#706973;--purple:#241b29;--red:#a43d56;--line:#d9d1d9;--white:#fffdfb;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.75 var(--sans)}
+a{color:inherit;text-decoration:none}
+.site-header{background:var(--purple);color:#eee8ef;border-bottom:2px solid #713448}
+.header-inner{width:min(1120px,calc(100% - 48px));min-height:76px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font:21px var(--serif);color:#fff}
+.header-links{display:flex;flex-wrap:wrap;gap:24px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#dfd6e2}
+.header-links a:hover{color:#f09aaa}
+main{width:min(1120px,calc(100% - 48px));margin:auto}
+.breadcrumbs{padding:24px 0 0;font-size:11px;color:var(--muted)}
+.breadcrumbs a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.book-hero{display:grid;grid-template-columns:minmax(230px,.72fr) minmax(0,1.28fr);gap:8%;align-items:center;padding:50px 0 58px}
+.cover-wrap{display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 75%,#75424f 0,#453044 40%,#241b29 78%)}
+.cover{display:block;width:min(100%,320px);height:auto;box-shadow:18px 18px 34px #080a0877}
+.eyebrow{color:var(--red);font:700 10px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+h1{font:500 clamp(42px,6vw,66px)/1.08 var(--serif);letter-spacing:-.04em;margin:12px 0 16px}
+.summary{font:16px/1.9 var(--serif);color:#423b45;margin:0 0 25px;max-width:690px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 24px;margin:0 0 29px}
+.fact dt{font:700 9px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+.fact dd{margin:0;font-size:12px;color:#514a55}
+.actions{display:flex;flex-wrap:wrap;gap:11px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:12px 17px;border:1px solid #9a879e;background:transparent;color:var(--purple);font:700 10px var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.button-primary{background:var(--purple);border-color:var(--purple);color:#fff}
+.button:hover{border-color:var(--red);color:var(--red)}
+.button-primary:hover{background:#642c45;border-color:#642c45;color:#fff}
+.book-description{border-top:1px solid var(--line);padding:37px 0 55px;max-width:830px}
+.book-description h2{font:500 30px var(--serif);letter-spacing:-.02em;margin:0 0 17px}
+.book-description p{margin:0 0 16px;line-height:1.9;color:#4e4751}
+.page-footer{background:var(--purple);border-top:2px solid #713448;color:#d8cedb;padding:23px 0;margin-top:20px}
+.footer-inner{width:min(1120px,calc(100% - 48px));margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:10px}
+.footer-inner a{color:#f09aaa}
+@media(max-width:720px){.header-inner{align-items:flex-start;flex-direction:column;justify-content:center;padding:15px 0;gap:10px}.header-links{gap:13px 18px}.book-hero{grid-template-columns:1fr;gap:31px;padding:35px 0 44px}.cover-wrap{max-width:440px;margin:auto;width:100%;padding:18px}.cover{width:min(100%,280px)}h1{font-size:clamp(40px,11vw,56px)}.summary{font-size:15px}.book-description{padding:30px 0 42px}.footer-inner{align-items:flex-start;flex-direction:column}}

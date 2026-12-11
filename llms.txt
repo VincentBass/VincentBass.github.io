@@ -1,0 +1,19 @@
+# Vincent Bass
+
+> Vincent Bass is an author of dark, restrained allegorical fiction about mental health, complicated relationships, and the things people build to protect themselves.
+
+Base URL: https://vincentbass.netlify.app/
+
+## Books
+
+- [War of Creation](war-of-creation.html): Published novella; about what we build to protect ourselves and what it costs to stop.
+- [War of Creation — Chapter One](war-of-creation-chapter-one.html): Read the opening chapter.
+- [Eye](eye.html): First book in the Fractured Souls series; written and undergoing editing and peer review, not yet published.
+- [Eye — Chapter One](eye-chapter-one.html): Read the opening chapter.
+
+## Author
+
+- [About Vincent Bass](about.html)
+- [Goodreads author profile](https://www.goodreads.com/author/show/73568481.Vincent_Bass)
+- [Amazon Author page](https://amazon.com/author/vincentbass)
+- [Contact by email](mailto:vincentbassemail@gmail.com)

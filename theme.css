@@ -1,0 +1,43 @@
+:root{color-scheme:dark;--paper:#17131a;--ink:#eee8ef;--muted:#b5aab8;--purple:#241b29;--red:#d66b82;--line:#443747;--white:#241e29}
+html[data-theme="light"]{color-scheme:light;--paper:#f3eff2;--ink:#28222b;--muted:#706973;--purple:#241b29;--red:#a43d56;--line:#d9d1d9;--white:#fffdfb}
+html:not([data-theme="light"]){--green:#d9c4df}
+html[data-theme="light"]{--green:#3a2943}
+body{background:var(--paper);color:var(--ink)}
+.button{color:var(--ink);border-color:#756879}
+.button-primary{color:#fff}
+.summary,.book-description p{color:#d2c8d4}
+.fact dd{color:#c1b6c5}
+.breadcrumbs{color:var(--muted)}
+.author-links{background:#2b2230}
+.author-links p{color:#c6bac9}
+.author-quote{background:#2b2230;color:#eee2ee}
+.author-quote small{color:#ee9bad}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:8px 12px;border:1px solid #8c738f;background:transparent;color:#f3eaf4;font:700 10px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+.theme-toggle:hover,.theme-toggle:focus-visible{border-color:#f09aaa;color:#f09aaa;outline:2px solid transparent}
+html[data-theme="light"] .theme-toggle{color:#302536;border-color:#9a879e}
+html[data-theme="light"] .summary,html[data-theme="light"] .book-description p{color:#514a55}
+html[data-theme="light"] .fact dd{color:#514a55}
+html[data-theme="light"] .author-links{background:#e9e1e8}
+html[data-theme="light"] .author-links p{color:#625965}
+html[data-theme="light"] .author-quote{background:#eae3e9;color:#413340}
+html[data-theme="light"] .author-quote small{color:var(--red)}
+html:not([data-theme="light"]) body:has(#nav) nav{color:#e0d6e4}
+html:not([data-theme="light"]) body:has(#nav) .hero-copy p,html:not([data-theme="light"]) body:has(#nav) .review-head p,html:not([data-theme="light"]) body:has(#nav) .contact-inner p{color:#c8bdcd}
+html:not([data-theme="light"]) body:has(#nav) .book-switch{border-color:#6d5e72;color:#eaddec}
+html:not([data-theme="light"]) body:has(#nav) .button-line{border-color:#84738a;color:#eee5f0}
+html:not([data-theme="light"]) body:has(#nav) .feature-copy a[href*="amazon.com/dp"]{background:#f3eff2;color:#241b29;font-size:12px}
+html:not([data-theme="light"]) body:has(#nav) .notes,html:not([data-theme="light"]) body:has(#nav) .reader-reviews,html:not([data-theme="light"]) body:has(#nav) .newsletter{background:#1d1821;color:#eee8ef}
+html:not([data-theme="light"]) body:has(#nav) .review{background:#211a25;color:#eee8ef}
+html:not([data-theme="light"]) body:has(#nav) .card{background:#2a222f}
+html:not([data-theme="light"]) body:has(#nav) .card p{color:#c3b8c8}
+html:not([data-theme="light"]) body:has(#nav) .card a,html:not([data-theme="light"]) body:has(#nav) .text-link{color:#e5cde9}
+html:not([data-theme="light"]) body:has(#nav) .review-form{background:#28212d}
+html:not([data-theme="light"]) body:has(#nav) .field label{color:#e4d9e7}
+html:not([data-theme="light"]) body:has(#nav) .field input,html:not([data-theme="light"]) body:has(#nav) .field select,html:not([data-theme="light"]) body:has(#nav) .field textarea{background:#1b171e;color:#f0eaf1;border-color:#5b4b60}
+html:not([data-theme="light"]) body:has(#nav) .review-note,html:not([data-theme="light"]) body:has(#nav) .review-status{color:#d7cbdc}
+html:not([data-theme="light"]) body:has(#nav) .signup{border-color:#65576a}
+html:not([data-theme="light"]) body:has(#nav) .signup input,html:not([data-theme="light"]) body:has(#nav) .signup button{color:#eee5f0}
+html:not([data-theme="light"]) body:has(#nav) .form-note{color:#bdb2c2}
+html:not([data-theme="light"]) body:has(#nav) .contact-section{background:#27202c;border-color:#4c3c50}
+html:not([data-theme="light"]) body:has(#nav) .contact-email,html:not([data-theme="light"]) body:has(#nav) .contact-social{color:#e3d2e7}
+@media(max-width:720px){.theme-toggle{font-size:9px;padding:8px 10px}}
