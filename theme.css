@@ -3,6 +3,7 @@ html[data-theme="light"]{color-scheme:light;--paper:#f3eff2;--ink:#28222b;--mute
 html:not([data-theme="light"]){--green:#d9c4df}
 html[data-theme="light"]{--green:#3a2943}
 body{background:var(--paper);color:var(--ink)}
+.cover-scene,.series-art{background:radial-gradient(ellipse at center,#1d1821 0%,#261d2a 58%,#302333 100%)}
 .button{color:var(--ink);border-color:#756879}
 .button-primary{color:#fff}
 html:not([data-theme="light"]) .review-copy-cta{background:#a43d56;border-color:#a43d56;color:#fff}
