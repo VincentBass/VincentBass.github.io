@@ -5,6 +5,7 @@ html[data-theme="light"]{--green:#3a2943}
 body{background:var(--paper);color:var(--ink)}
 .button{color:var(--ink);border-color:#756879}
 .button-primary{color:#fff}
+html:not([data-theme="light"]) .review-copy-cta{background:#a43d56;border-color:#a43d56;color:#fff}
 .summary,.book-description p{color:#d2c8d4}
 .fact dd{color:#c1b6c5}
 .breadcrumbs{color:var(--muted)}
@@ -32,6 +33,10 @@ html:not([data-theme="light"]) body:has(#nav) .card{background:#2a222f}
 html:not([data-theme="light"]) body:has(#nav) .card p{color:#c3b8c8}
 html:not([data-theme="light"]) body:has(#nav) .card a,html:not([data-theme="light"]) body:has(#nav) .text-link{color:#e5cde9}
 html:not([data-theme="light"]) body:has(#nav) .review-form{background:#28212d}
+html:not([data-theme="light"]) body:has(#nav) .review-actions .button-dark{background:#a43d56;border-color:#a43d56;color:#fff}
+html:not([data-theme="light"]) body:has(#nav) .review-actions .button-dark:hover{background:#642c45;border-color:#642c45;color:#fff}
+html[data-theme="light"] body:has(#nav) .review-actions .button-dark{background:#3a2943;border-color:#3a2943;color:#fff}
+html[data-theme="light"] body:has(#nav) .review-actions .button-dark:hover{background:#642c45;border-color:#642c45;color:#fff}
 html:not([data-theme="light"]) body:has(#nav) .field label{color:#e4d9e7}
 html:not([data-theme="light"]) body:has(#nav) .field input,html:not([data-theme="light"]) body:has(#nav) .field select,html:not([data-theme="light"]) body:has(#nav) .field textarea{background:#1b171e;color:#f0eaf1;border-color:#5b4b60}
 html:not([data-theme="light"]) body:has(#nav) .review-note,html:not([data-theme="light"]) body:has(#nav) .review-status{color:#d7cbdc}
