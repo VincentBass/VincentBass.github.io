@@ -12,6 +12,8 @@ html:not([data-theme="light"]) .review-copy-cta{background:#a43d56;border-color:
 .breadcrumbs{color:var(--muted)}
 .author-links{background:#2b2230}
 .author-links p{color:#c6bac9}
+html:not([data-theme="light"]) .author-lede{color:#e3d7e5}
+html:not([data-theme="light"]) .author-content > div > p{color:#d8cddd;font-size:16px;line-height:1.85}
 .author-quote{background:#2b2230;color:#eee2ee}
 .author-quote small{color:#ee9bad}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:8px 12px;border:1px solid #8c738f;background:transparent;color:#f3eaf4;font:700 10px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;white-space:nowrap}

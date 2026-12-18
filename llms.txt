@@ -10,6 +10,8 @@ Base URL: https://vincentbass.github.io/
 - [War of Creation — Chapter One](war-of-creation-chapter-one.html): Read the opening chapter.
 - [Eye](eye.html): First book in the Fractured Souls series; written and undergoing editing and peer review, not yet published.
 - [Eye — Chapter One](eye-chapter-one.html): Read the opening chapter.
+- [Seven](seven.html): Second book in the Fractured Souls series, currently being written and not yet published.
+- [Seven — Chapter One: The Road East](seven-chapter-one.html): Read the opening chapter.
 
 ## Author
 
